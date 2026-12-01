@@ -1,3 +1,8 @@
+# There's A New, Better Version of CYaPass
+## CYaPass Is Still FREE, FOSS and Cross-Platform
+### Now It's Written In AvaloniaUI
+Please see the github repo: https://github.com/raddevus/CYaPass-Avalonia
+
 # CYaPass-Electron
 The official C'YaPass desktop app built on Electron (runs on Windows, Linux, Mac)
 
